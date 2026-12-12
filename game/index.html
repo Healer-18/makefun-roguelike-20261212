@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberbound Deck — a roguelike deckbuilder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="hud">
+    <div class="brand"><span class="brand-flame">◆</span> EMBERBOUND <em>DECK</em></div>
+    <div class="hud-stats">
+      <span class="stat hp" id="hud-hp" title="Health">♥ 72/72</span>
+      <span class="stat gold" id="hud-gold" title="Gold">● 99</span>
+      <span class="stat" id="hud-floor" title="Floor">Floor 1 · Ashen Stair</span>
+      <button class="hud-btn" id="btn-deck" title="View your deck (D)">▦ Deck <b id="hud-deck">12</b></button>
+      <button class="hud-btn" id="btn-sound" title="Toggle sound (M)">♪ Sound</button>
+      <button class="hud-btn" id="btn-help" title="How to play (H)">? Help</button>
+    </div>
+    <div class="relics" id="hud-relics" title="Relics"></div>
+  </header>
+  <main id="stage"></main>
+  <footer id="hint">Click a glowing room to travel · In battle click a card, then a foe · Keys 1–5 play cards · Space ends turn · D deck · H help</footer>
+</div>
+<div id="overlay" hidden></div>
+<div id="toast" hidden></div>
+<script src="game.js"></script>
+</body>
+</html>
